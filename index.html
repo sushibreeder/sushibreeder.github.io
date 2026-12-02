@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sai Sushma Mutyala: computer vision for real farm fields, statistics and data science.">
+<title>Sai Sushma Mutyala</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%}
+
+/* Layout: one left-aligned column, a single field image pair, quiet type. */
+:root {
+  --bg: #fbfcfa;
+  --fg: #1d221e;
+  --muted: #5d665f;
+  --rule: #e2e6e1;
+  --accent: #2f6b45;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #141815; --fg: #e4e8e3; --muted: #9aa49c; --rule: #2a302b; --accent: #8cc49d; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #141815; --fg: #e4e8e3; --muted: #9aa49c; --rule: #2a302b; --accent: #8cc49d; color-scheme: dark; }
+
+body { background: var(--bg); color: var(--fg); font: 400 1.0625rem/1.65 var(--sans); }
+.wrap { max-width: 44rem; margin: 0 auto; padding-block: 4.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 3.5rem; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+header { display: grid; gap: 1rem; }
+h1 { margin: 0; font-size: 2.125rem; line-height: 1.15; font-weight: 600; letter-spacing: -0.015em; text-wrap: balance; }
+.lede { margin: 0; font-size: 1.1875rem; max-width: 36rem; }
+.meta { margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; color: var(--muted); font-size: 0.9375rem; }
+
+h2 { margin: 0 0 1.25rem; font: 400 0.75rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+
+figure { margin: 0; display: grid; gap: 0.75rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pair img { display: block; width: 100%; height: auto; border-radius: 3px; }
+figcaption { font-size: 0.875rem; color: var(--muted); }
+.key { display: inline-flex; align-items: center; gap: 0.35rem; }
+.dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+
+.edu { list-style: none; margin: 0; padding: 0; display: grid; }
+.edu li { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1.5rem; padding-block: 0.9rem; border-top: 1px solid var(--rule); }
+.edu li:last-child { border-bottom: 1px solid var(--rule); }
+.deg { font-weight: 500; min-width: 0; }
+.yrs { font: 400 0.875rem/1.65 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.where { grid-column: 1 / -1; color: var(--muted); font-size: 0.9375rem; }
+
+.work { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.6rem; }
+.work li::marker { color: var(--accent); }
+.tools { margin: 0; }
+.work.sub { grid-column: 1 / -1; margin-top: 0.5rem; gap: 0.35rem; font-size: 0.975rem; }
+.proj { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; }
+.proj li { display: grid; gap: 0.3rem; }
+.proj a { font-weight: 500; }
+.proj p { margin: 0; }
+.stack { font: 400 0.8125rem/1.5 var(--mono); color: var(--muted); }
+.stack a { font-weight: 400; }
+.skills { margin: 0; display: grid; grid-template-columns: 12rem 1fr; gap: 0.7rem 1.5rem; }
+.skills dt { font-weight: 500; }
+.skills dd { margin: 0; min-width: 0; }
+footer { color: var(--muted); font-size: 0.875rem; }
+
+@media (max-width: 520px) {
+  .wrap { padding-block: 3rem; gap: 2.75rem; }
+  h1 { font-size: 1.75rem; }
+  .pair { grid-template-columns: 1fr; }
+  .edu li { grid-template-columns: 1fr; }
+  .yrs { text-align: left; }
+  .skills { grid-template-columns: 1fr; gap: 0.15rem; }
+  .skills dd { margin-bottom: 0.7rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1>Sai Sushma Mutyala</h1>
+    <p class="lede">I'm interested in projects that excite me and make a real difference. Currently building computer vision for real farm fields.</p>
+    <p class="meta">
+      <span>Newark, CA</span>
+      <a href="https://linkedin.com/in/sai-sushma-mutyala">LinkedIn</a>
+      <a href="https://github.com/sushibreeder">GitHub</a>
+    </p>
+  </header>
+
+  <figure>
+    <div class="pair">
+      <img src="img/row_raw.jpg" width="1200" height="675" alt="A row of young cotton plants on cracked soil, with small weeds around them.">
+      <img src="img/row_lab.jpg" width="1200" height="675" alt="The same photo with each plant outlined: cotton in blue, broadleaf weeds in red.">
+    </div>
+    <figcaption>A cotton row from the field, and the same frame with plant outlines:
+      <span class="key"><span class="dot" style="background:#50c8ff"></span>cotton</span>,
+      <span class="key"><span class="dot" style="background:#ff5a3c"></span>broadleaf weeds</span>.</figcaption>
+  </figure>
+
+  <section>
+    <h2>What I'm working on</h2>
+    <ul class="work">
+      <li>An end-to-end data pipeline for crop and weed images collected by field teams across several farms in Karnataka: cotton, chilli, maize and soybean</li>
+      <li>Labelling with a small team on a self-hosted CVAT server</li>
+      <li>Auto-labelling with foundation models (SAM3 to find plants, DINOv2/v3 to name them), which cut human labelling time</li>
+      <li>Instance-segmentation models (YOLOv8-seg) for crop and weed detection</li>
+      <li>Running the model on an NVIDIA Jetson for on-device use</li>
+      <li>Research in progress: no-human labelling and how well the models work on new fields (paper coming)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <ul class="edu">
+      <li><span class="deg">Agriculture Officer (Data &amp; Operations Analytics)</span><span class="yrs">Nov 2018 – Jun 2022</span>
+        <span class="where">Government of Karnataka, Raichur, India</span>
+        <ul class="work sub">
+          <li>Built risk models flagging high-risk zones, lifting crop-insurance enrollment 13% and securing recovery funds.</li>
+          <li>Ran 8 Crop Cutting Experiments with randomized sampling to build yield-forecasting datasets.</li>
+          <li>Automated validation for 6,000+ regional datasets, ensuring error-free data for state-level reporting.</li>
+        </ul></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <ul class="proj">
+      <li><a href="https://github.com/sushibreeder/NYC-Taxi-Fleet-Performance-Analysis-Dashboard">Robotaxi fleet performance: predictive modeling &amp; causal inference</a>
+        <p>An XGBoost model that cut trip-duration prediction error (RMSE) by 42.3% over a baseline, plus a causal analysis showing payment method has no significant effect on tips (p=0.43).</p>
+        <span class="stack">Python · XGBoost · Streamlit · DuckDB · CausalInference · <a href="https://nyc-taxi-fleet-performance-analysis-dashboard-m9srulrllkeivnsa.streamlit.app/">Live app</a></span></li>
+      <li><a href="https://github.com/sushibreeder/resume-matcher-ai">GenAI resume matcher &amp; analyzer</a>
+        <p>A privacy-first resume analyzer using LLMs and hybrid semantic search for real-time ATS scoring, built in-memory for zero data retention.</p>
+        <span class="stack">Python · Llama 3.3 · Groq · Streamlit · <a href="https://resumematcherandreviewer.streamlit.app/">Live app</a></span></li>
+      <li><a href="https://github.com/sushibreeder/amazon-reviews-analysis">End-to-end NLP pipeline for Amazon reviews</a>
+        <p>Processes 5M+ product reviews; a sentiment model at 90.3% accuracy served through FastAPI, with a dashboard that flags products with rising negative sentiment.</p>
+        <span class="stack">Python · scikit-learn · spaCy · FastAPI · Dash</span></li>
+      <li><a href="https://github.com/sushibreeder/pancreatic_celltype_clustering_scRNAseq">Genomic data integration and clustering</a>
+        <p>A single-cell RNA-seq pipeline: quality control, batch-effect correction with CCA, and unsupervised clustering with UMAP to identify pancreatic cell populations.</p>
+        <span class="stack">R · Seurat · PCA · UMAP · CCA</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><span class="deg">M.S. in Statistics &amp; Data Science</span><span class="yrs">2023 – 2025</span>
+        <span class="where">Texas A&amp;M University, College Station, TX · CGPA 3.82/4</span></li>
+      <li><span class="deg">M.Sc. in Genetics &amp; Plant Breeding</span><span class="yrs">2015 – 2018</span>
+        <span class="where">UAS Raichur, India · CGPA 8.54/10</span></li>
+      <li><span class="deg">B.Sc. in Agricultural Sciences</span><span class="yrs">2011 – 2015</span>
+        <span class="where">UAS Raichur, India · CGPA 8.4/10</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <dt>ML &amp; Computer Vision</dt><dd>PyTorch, YOLOv8, SAM2/SAM3, DINOv3, OpenCV, scikit-learn, active learning, NVIDIA Jetson, TensorRT</dd>
+      <dt>Data Engineering</dt><dd>Python, SQL, pandas, CVAT, Docker, Git, CUDA, RunPod, AWS S3, Snowflake</dd>
+      <dt>Statistics</dt><dd>A/B testing, causal inference, regression, time-series forecasting, sampling design</dd>
+      <dt>Visualization</dt><dd>Tableau, Power BI, Streamlit</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p class="tools"><a href="https://linkedin.com/in/sai-sushma-mutyala">linkedin.com/in/sai-sushma-mutyala</a></p>
+  </section>
+
+  <footer>© 2026 Sai Sushma Mutyala</footer>
+</div>
+</body>
+</html>
